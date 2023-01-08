@@ -2,7 +2,7 @@
 
 #include <opencv2/opencv.hpp>
 
-#include <camera_info_manager/camera_info_manager.h>
+#include <camera_info_manager/camera_info_manager.hpp>
 #include <cv_bridge/cv_bridge.h>
 
 #include <memory>
