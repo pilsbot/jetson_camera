@@ -19,6 +19,11 @@ The node is meant to run as a nodelet (`jetson_camera/JetsonCameraNodelet`). In 
 
 ## Miscellaneous stuff
 
+If you want to try out if the camera works, run ssh with X-forwarding and:
+```
+st-launch-1.0 nvarguscamerasrc ! 'video/x-raw(memory:NVMM),width=1280, height=720, framerate=30/1, format=NV12' ! nvvidconv flip-method=0 ! 'video/x-raw,width=960, height=616' ! nvvidconv ! xvimagesink -e
+```
+
 ### Red tint on camera image
 
 The image captured by this node may have a red tint that is more pronounced near the edges. This can be fixed to a degree by using an ISP camera override.
