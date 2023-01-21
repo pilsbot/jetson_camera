@@ -16,7 +16,7 @@ namespace jetson_camera
 JetsonCameraNode::JetsonCameraNode(const rclcpp::NodeOptions& options)
     : Node("JetsonCameraNode", options)
     {
-        subNode = create_sub_node("camera_sub");
+        subNode = create_sub_node("camsub"); // this can only take a string up to 10 chars
 
 	image_transport::ImageTransport imageTransport(subNode);
 
